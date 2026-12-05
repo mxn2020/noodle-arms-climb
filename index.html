@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <title>Noodle Arms Climb</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="top"></div>
+    <p id="toast" hidden></p>
+    <div id="result" hidden></div>
+    <div id="sticks">
+      <div class="hand" id="hand-left">
+        <div class="stick" id="stick-left" aria-label="Left arm aim"><div class="knob"></div></div>
+        <button type="button" id="grab-left">Grab</button>
+      </div>
+      <div class="hand" id="hand-right">
+        <div class="stick" id="stick-right" aria-label="Right arm aim"><div class="knob"></div></div>
+        <button type="button" id="grab-right">Grab</button>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
